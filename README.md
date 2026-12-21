@@ -7,7 +7,6 @@
 ![Status](https://img.shields.io/badge/status-working_prototype-ffd93d?style=for-the-badge)
 ![Stack](https://img.shields.io/badge/React_·_Three.js_·_FastAPI-6bcbff?style=for-the-badge)
 ![LLM](https://img.shields.io/badge/LLM-provider_independent-b388ff?style=for-the-badge)
-![License](https://img.shields.io/badge/license-MIT-4ade80?style=for-the-badge)
 
 ### A multi-agent AI app where four characters debate your project idea in a 3D boardroom, and a judge turns the debate into a structured MVP plan.
 
