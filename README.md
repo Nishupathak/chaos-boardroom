@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Chaos Boardroom: four AI agents debate your idea in 3D" width="100%">
+<img src="./chaos-boardroom-pro/assets/banner.svg" alt="Chaos Boardroom: four AI agents debate your idea in 3D" width="100%">
 
 <br/>
 
