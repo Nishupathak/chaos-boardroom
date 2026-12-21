@@ -11,7 +11,7 @@
 
 ### A multi-agent AI app where four characters debate your project idea in a 3D boardroom, and a judge turns the debate into a structured MVP plan.
 
-**[🚀 Live demo](https://YOUR-LIVE-LINK)** · **[🎬 Demo video](https://YOUR-VIDEO-LINK)** · **[📖 How it works](#-how-it-works)** · **[⚡ Run it locally](#-run-it-locally)**
+· **[📖 How it works](#-how-it-works)** · **[⚡ Run it locally](#-run-it-locally)**
 
 <br/>
 
@@ -52,15 +52,6 @@ This is also my **first multi-agent project**, so the [lessons](#-what-i-learned
 
 </div>
 
-<table>
-<tr>
-<td align="center" width="33%"><img src="./docs/3d-boardroom.png" alt="The 3D boardroom"><br/><sub><b>3D boardroom</b><br/>message orbs travel between agents</sub></td>
-<td align="center" width="33%"><img src="./docs/report-card.png" alt="Report card with radar chart"><br/><sub><b>Judge's report</b><br/>score, radar, risks, stack, plan</sub></td>
-<td align="center" width="33%"><img src="./docs/mobile.png" alt="Mobile layout"><br/><sub><b>Mobile layout</b><br/>subtitle card and bottom sheet</sub></td>
-</tr>
-</table>
-
----
 
 ## ✨ Features
 
