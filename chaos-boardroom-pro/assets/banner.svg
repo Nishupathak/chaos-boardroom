@@ -1,80 +1,460 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Chaos Boardroom: four AI agents debate your idea in 3D" xmlns:c2pa="http://c2pa.org/manifest">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b0820"/><stop offset="0.5" stop-color="#241a5e"/><stop offset="1" stop-color="#0d2a4d"/>
-    </linearGradient>
-    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffd93d"/><stop offset="0.5" stop-color="#ff6b9d"/><stop offset="1" stop-color="#6bcbff"/>
-    </linearGradient>
-    <radialGradient id="table" cx="0.5" cy="0.4" r="0.7">
-      <stop offset="0" stop-color="#4a3bb8"/><stop offset="1" stop-color="#1b1545"/>
-    </radialGradient>
-    <radialGradient id="o1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#fff3a8"/><stop offset="1" stop-color="#e0a800"/></radialGradient>
-    <radialGradient id="o2" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#ffb3b3"/><stop offset="1" stop-color="#e03a3a"/></radialGradient>
-    <radialGradient id="o3" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#c2ecff"/><stop offset="1" stop-color="#2f9be0"/></radialGradient>
-    <radialGradient id="o4" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#e3d1ff"/><stop offset="1" stop-color="#7c4dff"/></radialGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>
-  </defs>
-  <rect width="1200" height="420" fill="url(#bg)"/>
-  <g fill="#ffffff" opacity="0.65">
-    <circle cx="80" cy="60" r="1.6"/><circle cx="210" cy="130" r="1.2"/><circle cx="340" cy="40" r="1.8"/><circle cx="470" cy="95" r="1.2"/>
-    <circle cx="610" cy="35" r="1.5"/><circle cx="760" cy="80" r="1.8"/><circle cx="880" cy="30" r="1.2"/><circle cx="1010" cy="110" r="1.6"/>
-    <circle cx="1130" cy="55" r="1.4"/><circle cx="140" cy="300" r="1.4"/><circle cx="1090" cy="330" r="1.6"/><circle cx="60" cy="380" r="1.2"/>
-  </g>
+<div align="center">
 
-  <!-- floor grid (perspective) -->
-  <g stroke="#4b3f9e" stroke-width="1" opacity="0.35">
-    <line x1="0" y1="330" x2="1200" y2="330"/><line x1="0" y1="352" x2="1200" y2="352"/><line x1="0" y1="380" x2="1200" y2="380"/><line x1="0" y1="414" x2="1200" y2="414"/>
-    <line x1="600" y1="300" x2="-200" y2="420"/><line x1="600" y1="300" x2="100" y2="420"/><line x1="600" y1="300" x2="400" y2="420"/>
-    <line x1="600" y1="300" x2="600" y2="420"/><line x1="600" y1="300" x2="800" y2="420"/><line x1="600" y1="300" x2="1100" y2="420"/><line x1="600" y1="300" x2="1400" y2="420"/>
-  </g>
+<img src="./chaos-boardroom-pro/assets/banner.svg" alt="Chaos Boardroom: four AI agents debate your idea in 3D" width="100%">
 
-  <!-- table -->
-  <ellipse cx="600" cy="352" rx="250" ry="46" fill="#000" opacity="0.45" filter="url(#soft)"/>
-  <ellipse cx="600" cy="336" rx="240" ry="44" fill="#120e30"/>
-  <ellipse cx="600" cy="326" rx="240" ry="44" fill="url(#table)" stroke="#8a6bff" stroke-width="2"/>
-  <ellipse cx="600" cy="326" rx="170" ry="28" fill="none" stroke="#ff6b9d" stroke-width="2" opacity="0.8"/>
-  <ellipse cx="600" cy="326" rx="120" ry="19" fill="none" stroke="#6bcbff" stroke-width="2" opacity="0.8"/>
+<br/>
 
-  <!-- chain beams between agents -->
-  <g fill="none" stroke-width="3" stroke-linecap="round" filter="url(#glow)">
-    <path d="M 255 250 Q 330 170 430 215" stroke="#ffd93d"/>
-    <path d="M 430 215 Q 515 165 620 215" stroke="#ff6b6b"/>
-    <path d="M 620 215 Q 715 165 790 235" stroke="#6bcbff"/>
-  </g>
-  <g fill="#fff" filter="url(#glow)"><circle cx="338" cy="196" r="5"/><circle cx="528" cy="191" r="5"/><circle cx="708" cy="193" r="5"/></g>
+![Status](https://img.shields.io/badge/status-working_prototype-ffd93d?style=for-the-badge)
+![Stack](https://img.shields.io/badge/React_·_Three.js_·_FastAPI-6bcbff?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM-provider_independent-b388ff?style=for-the-badge)
 
-  <!-- agents: glossy orbs on pedestals -->
-  <g>
-    <ellipse cx="255" cy="318" rx="52" ry="12" fill="#1b1545" stroke="#ffd93d" stroke-width="2"/>
-    <circle cx="255" cy="262" r="44" fill="url(#o1)" filter="url(#glow)"/>
-    <ellipse cx="240" cy="246" rx="14" ry="8" fill="#fff" opacity="0.55"/>
-  </g>
-  <g>
-    <ellipse cx="430" cy="290" rx="52" ry="12" fill="#1b1545" stroke="#ff6b6b" stroke-width="2"/>
-    <circle cx="430" cy="236" r="44" fill="url(#o2)" filter="url(#glow)"/>
-    <ellipse cx="415" cy="220" rx="14" ry="8" fill="#fff" opacity="0.55"/>
-  </g>
-  <g>
-    <ellipse cx="620" cy="290" rx="52" ry="12" fill="#1b1545" stroke="#6bcbff" stroke-width="2"/>
-    <circle cx="620" cy="236" r="44" fill="url(#o3)" filter="url(#glow)"/>
-    <ellipse cx="605" cy="220" rx="14" ry="8" fill="#fff" opacity="0.55"/>
-  </g>
-  <g>
-    <ellipse cx="800" cy="318" rx="52" ry="12" fill="#1b1545" stroke="#b388ff" stroke-width="2"/>
-    <circle cx="800" cy="262" r="44" fill="url(#o4)" filter="url(#glow)"/>
-    <ellipse cx="785" cy="246" rx="14" ry="8" fill="#fff" opacity="0.55"/>
-  </g>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
-    <text x="255" y="198" fill="#ffd93d">Chintu</text>
-    <text x="430" y="170" fill="#ff6b6b">Uncle</text>
-    <text x="620" y="170" fill="#6bcbff">Baba</text>
-    <text x="800" y="198" fill="#b388ff">Judge</text>
-  </g>
+### A multi-agent AI app where four characters debate your project idea in a 3D boardroom, and a judge turns the debate into a structured MVP plan.
 
-  <!-- title -->
-  <text x="600" y="92" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="900" fill="#000" opacity="0.35" transform="translate(3 4)">Chaos Boardroom</text>
-  <text x="600" y="92" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="900" fill="url(#title)">Chaos Boardroom</text>
-  <text x="600" y="132" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#cfc9ff">Four AI agents debate your idea in 3D. A judge writes your MVP plan.</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmN2YwNWZkMy1hNTBhLTQwODgtYjdhYS1hMmVlOGFlNTM1MDIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaETpRnt/vYgQ9YYelkAM4R8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplZTc1YWQzNS1kMzhjLTRlYWUtOTIwMC1lNTM2NWE2OTBkN2VscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoThPYjwY3pnIXorOOfXyrpwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggd9WuPU4jQ4HwUl20girD/Vb5eFlz4f0pNr14m3J6brSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBNKug0FcxlXgcvArS7rr48AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHf+329tHF6jcLGU32m3Lc3UejPjJIiIbLn8uH/zg57AZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRa4Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY3ZjA1ZmQzLWE1MGEtNDA4OC1iN2FhLWEyZWU4YWU1MzUwMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjljOGVhZTA4LWQ2YzktNDkwNC04NjllLWJjYmEwYjI2N2I3YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB31a49TiNDgfBSXbSCKsP9Vvl4WXPh/Sk2vXibcnputKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggGXDXel6P4qoIz4+LOYRD8Lxx15A1/QtwrjK6YNDxtueiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg/ikHfCRhtcGS5EC5hPGYRdMBL2mrZqKIWxb7xy7746h0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDXQ9qWGld6yL0WOObZnLb9cBee4KWnrSMg0IAhTnXXtixsLZV1yJeOYQIDPZLVxWoiC0sieroJ7BB5/qOjoi7w=</c2pa:manifest></metadata></svg>
+ **[📖 How it works](#-how-it-works)** · **[⚡ Run it locally](#-run-it-locally)**
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bird/3D/bird_3d.png" width="64" alt="Chintu the pigeon">&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hot%20beverage/3D/hot_beverage_3d.png" width="64" alt="Chai-Cup Uncle">&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Satellite%20antenna/3D/satellite_antenna_3d.png" width="64" alt="Router Baba">&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Balance%20scale/3D/balance_scale_3d.png" width="64" alt="The Judge">
+
+</div>
+
+---
+
+## 💡 The problem
+
+Most people start building an idea after feedback from one or two friends who say *"nice!"*. The real risks, the right stack and the realistic scope only show up weeks later.
+
+**Chaos Boardroom** gives an idea a fast stress-test from four different viewpoints, in under a minute:
+
+| Question you usually skip | Who answers it |
+|---|---|
+| *Who would actually love this?* | 🐦 Chintu, the hype machine |
+| *What will go wrong?* | ☕ Chai-Cup Uncle, the critic |
+| *What do I build it with, and what first?* | 📡 Router Baba, the tech lead |
+| *So, is it worth doing? What is the plan?* | ⚖️ The Judge, who writes a strict-JSON report |
+
+> **Honest note:** this is a way to stress-test an idea and plan an MVP. It is AI opinion, **not market validation**. See [Limitations](#-limitations).
+
+This is also my **first multi-agent project**, so the [lessons](#-what-i-learned-building-it) section is real, including the outages and rate limits I had to design around.
+
+---
+
+## 🎬 Demo
+
+<div align="center">
+
+<!-- TODO: record a 30 to 40 second screen capture and save it as docs/demo.gif -->
+<img src="./docs/demo.gif" alt="Demo: pitching an idea and watching the agents debate" width="85%">
+
+
+## ✨ Features
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Brain/3D/brain_3d.png" width="34" align="left">&nbsp;**Real multi-agent chain**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Each agent reads everything said before it. Same model, different roles.
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Movie%20camera/3D/movie_camera_3d.png" width="34" align="left">&nbsp;**3D scene with 3 camera modes**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cinema, **character POV** (see through the speaker's eyes) and free look.
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sparkles/3D/sparkles_3d.png" width="34" align="left">&nbsp;**Live streaming**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Words appear token by token in speech bubbles and a subtitle card.
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Video%20game/3D/video_game_3d.png" width="34" align="left">&nbsp;**Wait-time mini-game**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Catch the floating icons while the Judge deliberates.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png" width="34" align="left">&nbsp;**Structured report**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Score, 5-axis radar chart, risks, recommended stack, MVP plan, PDF export.
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Gear/3D/gear_3d.png" width="34" align="left">&nbsp;**4 use cases, tone and language**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Startup, hackathon, freelance, portfolio. Gentle to savage. English or Hinglish.
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Memo/3D/memo_3d.png" width="34" align="left">&nbsp;**History and comparison**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Saved per browser. Tick two ideas to overlay their radar charts.
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Shield/3D/shield_3d.png" width="34" align="left">&nbsp;**Built for the public web**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rate limits, private history, retry and model fallback, mobile layout.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧠 How it works
+
+### 1. The big picture
+
+```mermaid
+flowchart LR
+    U(["👤 You"]) -->|"pitch an idea"| UI
+
+    subgraph FE["🖥️ Frontend · React + Three.js"]
+        UI["Input and settings"]
+        S3D["3D boardroom<br/>characters · POV camera"]
+        CHAIN["Chain stepper<br/>and subtitle card"]
+        REP["Report card<br/>radar · PDF"]
+    end
+
+    UI -->|"POST /boardroom"| API
+
+    subgraph BE["⚙️ Backend · FastAPI"]
+        API["Validation and<br/>rate limit"]
+        PROMPT["Prompt builder<br/>mode · tone · language"]
+        LOOP["Agent loop<br/>shared transcript"]
+        PARSE["Judge JSON<br/>parser and validator"]
+        DB[("SQLite<br/>private history")]
+    end
+
+    API --> PROMPT --> LOOP
+    LOOP <-->|"streaming, retry,<br/>model fallback"| LLM["🧠 LLM provider<br/>OpenAI-compatible API"]
+    LOOP --> PARSE --> DB
+
+    LOOP -. "SSE: start · token · end" .-> S3D
+    LOOP -. "SSE" .-> CHAIN
+    PARSE -. "SSE: report" .-> REP
+
+    classDef fe fill:#1d1748,stroke:#6bcbff,color:#fff
+    classDef be fill:#1d1748,stroke:#ff6b9d,color:#fff
+    classDef ai fill:#2a1a5e,stroke:#b388ff,color:#fff
+    class UI,S3D,CHAIN,REP fe
+    class API,PROMPT,LOOP,PARSE,DB be
+    class LLM ai
+```
+
+### 2. One request, step by step
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor You
+    participant UI as React + 3D scene
+    participant API as FastAPI
+    participant LLM as LLM provider
+
+    You->>UI: Type an idea, press Pitch
+    UI->>API: POST /boardroom (idea, mode, tone, language)
+    API->>API: Check rate limit, build the four prompts
+
+    loop For each agent: Chintu, Uncle, Baba, Judge
+        API-->>UI: event start (camera flies to the speaker)
+        API->>LLM: role prompt + full transcript so far
+        LLM-->>API: stream tokens
+        API-->>UI: event token (speech bubble types live)
+        API-->>UI: event end
+    end
+
+    API->>API: Parse and validate the judge JSON, save to SQLite
+    API-->>UI: event report (score, radar, risks, stack, plan)
+    UI-->>You: Gavel slam, score count-up, report card
+```
+
+### 3. Why it is "multi-agent": context grows along the chain
+
+```mermaid
+flowchart TD
+    I["💡 <b>Idea</b>"] --> C1
+    C1["🐦 <b>Chintu</b><br/>reads: idea<br/>says what is exciting"] --> C2
+    C2["☕ <b>Uncle</b><br/>reads: idea + Chintu<br/>names the biggest risks"] --> C3
+    C3["📡 <b>Baba</b><br/>reads: idea + Chintu + Uncle<br/>picks a stack and a first build"] --> C4
+    C4["⚖️ <b>Judge</b><br/>reads: everything<br/>replies with strict JSON"] --> R
+    R["📄 <b>Report</b><br/>score · radar · risks · stack · MVP plan"]
+
+    style I fill:#ff6b9d,stroke:#fff,color:#000
+    style C1 fill:#ffd93d,stroke:#fff,color:#000
+    style C2 fill:#ff6b6b,stroke:#fff,color:#000
+    style C3 fill:#6bcbff,stroke:#fff,color:#000
+    style C4 fill:#b388ff,stroke:#fff,color:#000
+    style R fill:#4ade80,stroke:#fff,color:#000
+```
+
+In the app this is visible: a glowing orb travels along an arc from one character to the next while the next agent is "thinking", and a counter shows how many words of context have been passed down the chain.
+
+### 4. When the AI provider has a bad day
+
+Free-tier APIs return `429` and `503` more often than you would like (I hit both while building). The backend handles it instead of crashing:
+
+```mermaid
+flowchart LR
+    A["Call the model"] --> B{"Busy?<br/>429 or 5xx"}
+    B -- "no" --> OK["Stream tokens to the UI"]
+    B -- "yes" --> R["Wait 2s, 4s, 6s<br/>retry up to 3 times"]
+    R --> C{"Recovered?"}
+    C -- "yes" --> OK
+    C -- "no" --> F{"Fallback<br/>model set?"}
+    F -- "yes" --> A2["Try the fallback model"] --> OK
+    F -- "no" --> E["Send an error event<br/>the UI shows a clear message"]
+```
+
+---
+
+## 🎭 Meet the agents
+
+<table>
+<tr>
+<th></th><th>Agent</th><th>Job</th><th>3D model (built from primitives, no model files)</th>
+</tr>
+<tr>
+<td align="center"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bird/3D/bird_3d.png" width="48"></td>
+<td><b>Chintu</b><br/>Pigeon CEO</td>
+<td>Hypes the idea and names who would love it</td>
+<td>Crown, red tie, head bob, beak that moves when he talks</td>
+</tr>
+<tr>
+<td align="center"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hot%20beverage/3D/hot_beverage_3d.png" width="48"></td>
+<td><b>Chai-Cup Uncle</b><br/>The critic</td>
+<td>Finds the two biggest real risks. Tone follows the harshness slider</td>
+<td>Glasses, moustache, grumpy brows, rising steam</td>
+</tr>
+<tr>
+<td align="center"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Satellite%20antenna/3D/satellite_antenna_3d.png" width="48"></td>
+<td><b>Router Baba</b><br/>The tech lead</td>
+<td>Recommends a concrete stack and what to build first</td>
+<td>Antennas, blinking LEDs, pulsing Wi-Fi waves, white beard</td>
+</tr>
+<tr>
+<td align="center"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Balance%20scale/3D/balance_scale_3d.png" width="48"></td>
+<td><b>The Judge</b><br/>Final verdict</td>
+<td>Reads the whole debate and returns strict JSON</td>
+<td>Wig, robe, gavel that slams when the verdict lands</td>
+</tr>
+</table>
+
+---
+
+## 🎯 Use cases
+
+| | Mode | What changes | Plan format |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="28"> | **Startup idea** | Customers, business model, competition | 7 days |
+| <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Trophy/3D/trophy_3d.png" width="28"> | **Hackathon project** | What is buildable in 24 hours, demo wow-factor | 6 time blocks |
+| <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Briefcase/3D/briefcase_3d.png" width="28"> | **Freelance proposal** | Scope creep, deadlines, pricing | Scope, milestones, price, risks, delivery |
+| <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Graduation%20cap/3D/graduation_cap_3d.png" width="28"> | **Portfolio project** | Skills shown, uniqueness, completeness | 7 days |
+
+Typical uses: picking one idea out of five at a hackathon, scoping a client request before quoting, choosing a portfolio project that is actually buildable, or starting a conversation in a community.
+
+---
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,vite,js,threejs,python,fastapi,sqlite,html,css,github,vercel&theme=dark" alt="Tech stack icons">
+
+</div>
+
+| Layer | Tech | Why this choice |
+|---|---|---|
+| 3D scene | **React Three Fiber, drei, Three.js** | Declarative 3D inside React. Characters are built from primitives, so there are no model files to load |
+| UI | **React + Vite** | Fast dev loop, simple build |
+| Streaming | **Server-Sent Events** | One-way token streaming is exactly what SSE is for, and it needs no WebSocket server |
+| Backend | **FastAPI** | Async-friendly, typed request models, automatic docs at `/docs` |
+| LLM access | **OpenAI-compatible client** | One code path works with Gemini, Ollama, Groq, OpenRouter and others. Only 3 settings change |
+| Storage | **SQLite** | Zero setup, enough for per-visitor history |
+| Audio | **Web Audio API, Speech Synthesis** | Sound effects are generated in the browser. Voices use the device's built-in text-to-speech |
+
+---
+
+## ⚡ Run it locally
+
+**You need:** Python 3.10+, Node.js 18+, and an API key from any OpenAI-compatible provider (Google AI Studio has a free tier, or run a local model with Ollama).
+
+### 1. Clone
+
+```bash
+git clone https://github.com/YOUR-USERNAME/chaos-boardroom.git
+cd chaos-boardroom
+```
+
+### 2. Backend
+
+```bash
+cd backend
+python -m pip install -r requirements.txt
+```
+
+Set the three provider settings, then start the server.
+
+**Windows (PowerShell):**
+```powershell
+$env:LLM_BASE_URL="https://generativelanguage.googleapis.com/v1beta/openai/"
+$env:LLM_API_KEY="your-key"
+$env:LLM_MODEL="your-model-id"
+$env:LLM_FALLBACK_MODEL="optional-backup-model-id"
+python -m uvicorn main:app --reload
+```
+> If `python` is not recognized on Windows, use `py` instead (for example `py -m uvicorn main:app --reload`).
+
+**macOS / Linux:**
+```bash
+export LLM_BASE_URL="https://generativelanguage.googleapis.com/v1beta/openai/"
+export LLM_API_KEY="your-key"
+export LLM_MODEL="your-model-id"
+python -m uvicorn main:app --reload
+```
+
+Check **http://127.0.0.1:8000**. It should show the status and your model name.
+
+<details>
+<summary><b>Prefer to run everything free and offline with Ollama?</b></summary>
+
+```bash
+ollama pull llama3.2
+```
+```powershell
+$env:LLM_BASE_URL="http://localhost:11434/v1"
+$env:LLM_API_KEY="ollama"
+$env:LLM_MODEL="llama3.2"
+```
+Small local models are weaker and sometimes break the Judge's JSON, but they cost nothing and have no rate limits.
+</details>
+
+### 3. Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open **http://localhost:5173**, type an idea and press **Pitch it!**
+
+---
+
+## ⚙️ Configuration
+
+<details>
+<summary><b>Environment variables</b></summary>
+
+**Backend**
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `LLM_BASE_URL` | Gemini OpenAI-compatible URL | Provider endpoint |
+| `LLM_API_KEY` | none | Provider key. **Server side only, never in the frontend** |
+| `LLM_MODEL` | none (required) | Main model id |
+| `LLM_FALLBACK_MODEL` | none | Used if the main model keeps failing |
+| `ALLOWED_ORIGINS` | `*` | Comma-separated frontend URLs allowed by CORS. Set this in production |
+| `RATE_PER_HOUR` | `20` | Pitches per visitor per hour |
+| `DAILY_CAP` | `300` | Pitches per day for the whole site |
+| `DB_PATH` | `backend/history.db` | Where the SQLite file lives |
+
+**Frontend**
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `VITE_API_URL` | `http://127.0.0.1:8000` | Backend URL |
+</details>
+
+<details>
+<summary><b>API reference</b></summary>
+
+| Method | Path | Description |
+|---|---|---|
+| `GET` | `/` | Health check, shows the active model |
+| `POST` | `/boardroom` | Runs the debate. Body: `idea`, `mode`, `lang`, `harshness`. Returns an SSE stream |
+| `GET` | `/history` | Your saved reports (needs the `X-Client-Id` header) |
+| `GET` | `/history/{id}` | One saved report |
+| `DELETE` | `/history/{id}` | Delete one saved report |
+
+**SSE events from `/boardroom`**
+
+| Event | Payload | What the UI does |
+|---|---|---|
+| `start` | `agent`, `name` | Camera flies to that character |
+| `token` | `agent`, `text` | Appends words to the speech bubble |
+| `end` | `agent` | Marks the step done, shows timing |
+| `status` | `message` | Shows a "retrying" notice |
+| `report` | `report`, `id` | Gavel slam, count-up score, radar chart |
+| `error` | `message` | Shows a clear error message |
+| `done` | none | Stream finished |
+
+**Report shape**
+
+```json
+{
+  "score": 8,
+  "verdict": "One sentence summary",
+  "scores": { "market": 7, "tech": 9, "time": 6, "competition": 4, "impact": 8 },
+  "risks": ["..."],
+  "stack": ["..."],
+  "mvp_plan": ["Day 1: ...", "Day 2: ..."]
+}
+```
+</details>
+
+---
+
+## 🗂️ Project structure
+
+```text
+chaos-boardroom/
+├── assets/
+│   └── banner.svg
+├── docs/                   # screenshots and demo gif used in this README
+├── backend/
+│   ├── main.py             # FastAPI app: prompts, agent loop, SSE, retry, rate limit, SQLite
+│   └── requirements.txt
+├── frontend/
+│   ├── index.html
+│   ├── package.json
+│   └── src/
+│       ├── App.jsx         # 3D scene, characters, camera rig, chain stepper, report, history
+│       ├── main.jsx
+│       └── index.css
+└── README.md
+```
+
+---
+
+## 🧩 What I learned building it
+
+| Problem I hit | What I did about it |
+|---|---|
+| **API credits ran out** mid-project | Made the LLM layer provider-independent (OpenAI-compatible client). Switching to another provider is 3 environment variables, no code change |
+| **`503` and `429` errors** from a busy free tier | Added retries with backoff, an optional fallback model, and a clear in-app notice while it retries |
+| **LLM returned JSON wrapped in extra text** | Server extracts the first `{` to the last `}`, validates and clamps every field, and fails with a readable message if it cannot |
+| **A public link exposes my API quota** | Per-visitor and daily rate limits, plus CORS restricted to my frontend URL |
+| **A shared database would leak ideas between visitors** | Each browser gets a random ID. History is only returned to the browser that created it |
+| **Waiting feels slow when 4 agents run in sequence** | Streamed tokens, a visible chain with timings, rotating tips and a small game |
+| **3D on a phone** | Lighter scene, no 3D bubbles on small screens, a subtitle card and a collapsible report sheet |
+
+---
+
+## 🔒 Safety and privacy
+
+- The API key lives **only** in backend environment variables.
+- History is stored per visitor ID (random, in the browser). Clearing browser storage loses it.
+- Ideas are sent to the configured LLM provider. Do not paste anything confidential. Free tiers of some providers may use prompts to improve their products, so check your provider's terms.
+- Input is capped at 300 characters.
+
+---
+
+## ⚠️ Limitations
+
+- Output is **LLM opinion**, not research. It can be generic, wrong or overconfident.
+- It does **not** search the web yet, so competitors are named from the model's own knowledge.
+- Voices use the browser's built-in text-to-speech, so quality depends on the device and browser.
+- The rate limiter is in memory. It resets on restart and is per server instance.
+- Characters are stylised shapes, not scanned 3D models.
+
