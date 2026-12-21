@@ -7,11 +7,10 @@
 ![Status](https://img.shields.io/badge/status-working_prototype-ffd93d?style=for-the-badge)
 ![Stack](https://img.shields.io/badge/React_·_Three.js_·_FastAPI-6bcbff?style=for-the-badge)
 ![LLM](https://img.shields.io/badge/LLM-provider_independent-b388ff?style=for-the-badge)
-![License](https://img.shields.io/badge/license-MIT-4ade80?style=for-the-badge)
 
 ### A multi-agent AI app where four characters debate your project idea in a 3D boardroom, and a judge turns the debate into a structured MVP plan.
 
-**[🚀 Live demo](https://YOUR-LIVE-LINK)** · **[🎬 Demo video](https://YOUR-VIDEO-LINK)** · **[📖 How it works](#-how-it-works)** · **[⚡ Run it locally](#-run-it-locally)**
+ **[📖 How it works](#-how-it-works)** · **[⚡ Run it locally](#-run-it-locally)**
 
 <br/>
 
@@ -52,15 +51,6 @@ This is also my **first multi-agent project**, so the [lessons](#-what-i-learned
 
 </div>
 
-<table>
-<tr>
-<td align="center" width="33%"><img src="./docs/3d-boardroom.png" alt="The 3D boardroom"><br/><sub><b>3D boardroom</b><br/>message orbs travel between agents</sub></td>
-<td align="center" width="33%"><img src="./docs/report-card.png" alt="Report card with radar chart"><br/><sub><b>Judge's report</b><br/>score, radar, risks, stack, plan</sub></td>
-<td align="center" width="33%"><img src="./docs/mobile.png" alt="Mobile layout"><br/><sub><b>Mobile layout</b><br/>subtitle card and bottom sheet</sub></td>
-</tr>
-</table>
-
----
 
 ## ✨ Features
 
@@ -466,50 +456,6 @@ chaos-boardroom/
 
 - Output is **LLM opinion**, not research. It can be generic, wrong or overconfident.
 - It does **not** search the web yet, so competitors are named from the model's own knowledge.
-- The Judge occasionally returns broken JSON. The app shows an error and you can pitch again.
 - Voices use the browser's built-in text-to-speech, so quality depends on the device and browser.
 - The rate limiter is in memory. It resets on restart and is per server instance.
-- On free hosting the disk may be temporary, so saved history can disappear.
 - Characters are stylised shapes, not scanned 3D models.
-
----
-
-## 🗺️ Roadmap
-
-- [x] Multi-agent chain with streaming
-- [x] 3D scene, POV camera, chain visualization
-- [x] Use-case modes, tone and language settings
-- [x] History, comparison, radar chart, PDF export
-- [x] Rate limiting, private history, retry and fallback
-- [x] Mobile layout
-- [ ] Live deployment
-- [ ] Web search so Baba can cite real competitors
-- [ ] Debate rounds (agents reply to each other)
-- [ ] Pick your own agents (Investor, Customer, Security Expert)
-- [ ] Evaluation script: run 20 test ideas and measure JSON validity and score consistency
-- [ ] Shareable image of the report
-- [ ] Multiplayer room where a community votes on the next idea
-
----
-
-## 🤝 Contributing
-
-Ideas and pull requests are welcome. Open an issue first for bigger changes.
-
-## 📄 License
-
-MIT. See `LICENSE`.
-
----
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Seedling/3D/seedling_3d.png" width="40" alt="">
-
-**Built by [YOUR NAME](https://github.com/YOUR-USERNAME)** · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
-
-*My first multi-agent project. If it helped you stress-test an idea, a ⭐ makes my day.*
-
-<sub>3D icons by <a href="https://github.com/microsoft/fluentui-emoji">Microsoft Fluent Emoji</a> (MIT). Tech icons by <a href="https://skillicons.dev">skillicons.dev</a>.</sub>
-
-</div>
