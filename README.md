@@ -38,7 +38,7 @@ Most people start building an idea after feedback from one or two friends who sa
 
 > **Honest note:** this is a way to stress-test an idea and plan an MVP. It is AI opinion, **not market validation**. See [Limitations](#-limitations).
 
-This is also my **first multi-agent project**, so the [lessons](#-what-i-learned-building-it) section is real, including the outages and rate limits I had to design around.
+This is my **multi-agent project**, so the [lessons](#-what-i-learned-building-it) section is real, including the outages and rate limits I had to design around.
 
 ---
 
